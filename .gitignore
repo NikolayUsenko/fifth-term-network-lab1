@@ -1,0 +1,36 @@
+# Скомпилированная программа
+lab1
+
+# Объектные файлы и библиотеки
+*.o
+*.obj
+*.a
+*.so
+*.out
+
+# Отладочная информация и дампы
+*.dSYM/
+*.dwo
+core
+core.*
+vgcore.*
+
+# Артефакты сборки (если позже появится CMake или Make)
+build/
+cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+compile_commands.json
+
+# VS Code (локальные настройки редактора)
+.vscode/*
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/settings.json
+
+# Временные файлы и резервные копии
+*~
+*.swp
+*.tmp
+*.log
